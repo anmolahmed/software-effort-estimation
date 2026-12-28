@@ -1,0 +1,7 @@
+Group,Trial,Solver,Activation,Neurons,CV MAE,CV MAE std,Folds not converged
+Best per solver,6,adam,logistic,100,2537.800124745186,566.7985586194508,0
+Best per solver,19,lbfgs,logistic,5,2450.0297661141353,369.8546316411232,0
+Best per solver,39,sgd,logistic,20,2561.761225321345,608.174384915225,0
+Best per activation,19,lbfgs,logistic,5,2450.0297661141353,369.8546316411232,0
+Best per activation,31,lbfgs,relu,5,2523.662136210555,401.1042435934606,0
+Best per activation,12,adam,tanh,100,2556.0340532564433,605.7501420067049,0

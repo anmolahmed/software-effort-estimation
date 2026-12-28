@@ -1,0 +1,8 @@
+,Skewness before,Skewness after log,IQR outliers before,IQR outliers after log
+AFP,9.8,0.55,62,6
+Input,14.38,-0.56,59,30
+Output,5.15,-0.48,54,0
+Enquiry,4.04,-0.35,50,0
+File,7.47,-0.52,56,81
+Interface,12.98,0.62,60,0
+Effort,3.93,0.08,54,3

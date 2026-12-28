@@ -1,0 +1,20 @@
+Column,Decision,Reason
+ID,Removed,"Row identifier, no relation to effort"
+AFP,Kept,Adjusted function points: total project size
+Input,Kept,Function points from external inputs
+Output,Kept,Function points from external outputs
+Enquiry,Kept,Function points from external enquiries
+File,Kept,Function points from internal logical files
+Interface,Kept,Function points from external interface files
+Added,Removed,Redundant: Added + Changed + Deleted = Input + Output + Enquiry + File + Interface in every project (added FP is a second breakdown of the same size)
+Changed,Removed,Redundant: Added + Changed + Deleted = Input + Output + Enquiry + File + Interface in every project (changed FP is a second breakdown of the same size)
+Deleted,Removed,Redundant: Added + Changed + Deleted = Input + Output + Enquiry + File + Interface in every project (deleted FP is a second breakdown of the same size)
+PDR_AFP,Removed,"Productivity = effort / size, calculated from the target (leakage)"
+PDR_UFP,Removed,"Productivity = effort / size, calculated from the target (leakage)"
+NPDR_AFP,Removed,"Normalised productivity, calculated from the target (leakage)"
+NPDU_UFP,Removed,"Normalised productivity, calculated from the target (leakage)"
+Resource,Kept,"Team type (category 1-4, not team size); one-hot encoded"
+Dev.Type,Removed,Constant column: only value is [0.0]
+Duration,Removed,"Project duration, only known after the project ends (leakage)"
+N_effort,Removed,"Normalised effort, derived from the target (leakage)"
+Effort,Target,Value to predict (person-hours)
